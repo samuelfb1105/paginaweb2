@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Samuel FB | Productor Multimedia</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- ESTRELLAS -->
+  <div class="stars"></div>
+
+  <!-- NAVBAR -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">
+        <img src="logo_samuel.png" alt="Logo Samuel FB">
+      </div>
+
+      <ul class="menu">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#sobre">Sobre mí</a></li>
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#portafolio">Portafolio</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="inicio">
+
+    <div class="hero-content">
+      <h1>Diseño del futuro</h1>
+
+      <p>
+        Producción multimedia, branding, diseño gráfico y experiencias
+        visuales inspiradas en el espacio y la tecnología.
+      </p>
+
+      <a href="#contacto" class="btn">Trabajemos juntos</a>
+    </div>
+
+    <div class="hero-image">
+      <img src="dimu.png" alt="Samuel FB">
+    </div>
+
+  </section>
+
+  <!-- SOBRE MI -->
+  <section class="about" id="sobre">
+
+    <div class="about-image">
+      <div class="dimu">
+        <img src="mifoto2.png" alt="Samuel">
+      </div>
+    </div>
+
+    <div class="about-text">
+      <h2>Hola, soy Samuel</h2>
+
+      <p>
+        Diseñador gráfico y productor multimedia apasionado por el arte
+        digital, la creatividad y la innovación tecnológica.
+      </p>
+
+      <p>
+        Mi mascota “DIMU” representa la conexión entre la creatividad
+        humana y el universo digital.
+      </p>
+    </div>
+
+  </section>
+
+  <!-- SERVICIOS -->
+  <section class="services" id="servicios">
+
+    <h2>Servicios</h2>
+
+    <div class="cards">
+
+      <div class="card">
+        <h3>Diseño Gráfico</h3>
+        <p>Identidad visual moderna y creativa.</p>
+      </div>
+
+      <div class="card">
+        <h3>Edición de videos</h3>
+        <p>Videos, motion graphics y contenido digital.</p>
+      </div>
+
+      <div class="card">
+        <h3>Diseño web </h3>
+        <p>Creación de paginas web.</p>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- PORTAFOLIO -->
+  <section class="portfolio" id="portafolio">
+
+    <h2>Portafolio</h2>
+
+    <div class="project-grid">
+      <button class="project-box active" data-project="0">
+        <h3>cortometraje</h3>
+        <p>Proyecto 1: cotometraje los 15 cuents peregrinos.</p>
+      </button>
+      <button class="project-box" data-project="1">
+        <h3>Fotografías</h3>
+        <p>Proyecto 2: galería de imágenes .</p>
+      </button>
+      <button class="project-box" data-project="2">
+        <h3>spoot publicitario</h3>
+        <p>Proyecto 3: video de producción con edición profesional.</p>
+      </button>
+    </div>
+
+    <div class="project-details active" id="project-0">
+      <h3>cortometraje</h3>
+      <p>Cortometraje los 15 cuents peregrinos.</p>
+      <video controls>
+        <source src="SATURNO.mp4" type="video/mp4">
+        
+      </video>
+    </div>
+
+    <div class="project-details" id="project-1">
+      <h3>Fotografías</h3>
+      <p>Una selección de imágenes de proyecto para mostrar estilo y dirección visual.</p>
+      <div class="photo-gallery" data-gallery="portfolio-photos">
+        <button class="photo-nav prev" data-gallery="portfolio-photos" aria-label="Foto anterior">❮</button>
+        <div class="photo-track-wrapper">
+          <div class="photo-track">
+            <div class="photo-card"><img src="image (1).png" alt="Foto 1"></div>
+            <div class="photo-card"><img src="image (2).png" alt="Foto 2"></div>
+            <div class="photo-card"><img src="image (3).png" alt="Foto 3"></div>
+          </div>
+        </div>
+        <button class="photo-nav next" data-gallery="portfolio-photos" aria-label="Siguiente foto">❯</button>
+      </div>
+    </div>
+
+    <div class="project-details" id="project-2">
+      <h3>Video de producción</h3>
+      <p>Video adicional para presentar tu trabajo audiovisual y edición.</p>
+      <video controls>
+        <source src="video02.mp4" type="video/mp4">
+        Tu navegador no soporta videos HTML5
+      </video>
+    </div>
+
+  </section>
+
+  <!-- CONTACTO -->
+  <section class="contact" id="contacto">
+
+    <h2>Contacto</h2>
+
+    <form>
+
+      <input type="text" placeholder="Tu nombre">
+
+      <input type="email" placeholder="Tu correo">
+
+      <textarea placeholder="Escribe tu mensaje"></textarea>
+
+      <button type="submit">Enviar mensaje</button>
+
+    </form>
+
+    <div class="contact-social">
+      <p>También puedes escribirme o seguirme en redes sociales:</p>
+      <div class="social-links">
+        <a href="https://instagram.com/sammulzx" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://facebook.com/tuusuario" target="_blank" rel="noopener">Facebook</a>
+        <a href="https://youtube.com/in/tuusuario" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2026 Samuel FB | Productor Multimedia</p>
+  </footer>
+
+  <script>
+    const projectBoxes = document.querySelectorAll('.project-box');
+    const projectDetails = document.querySelectorAll('.project-details');
+    let activeProject = 0;
+
+    function showProject(index) {
+      projectBoxes.forEach((box, idx) => {
+        box.classList.toggle('active', idx === index);
+      });
+
+      projectDetails.forEach((detail, idx) => {
+        detail.classList.toggle('active', idx === index);
+      });
+
+      activeProject = index;
+      document.getElementById('project-' + index).scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+
+    projectBoxes.forEach((box) => {
+      box.addEventListener('click', () => {
+        const index = Number(box.dataset.project);
+        showProject(index);
+      });
+    });
+
+    const photoGalleries = document.querySelectorAll('.photo-gallery');
+
+    photoGalleries.forEach((gallery) => {
+      const track = gallery.querySelector('.photo-track');
+      const cards = Array.from(track.children);
+      const prevButton = gallery.querySelector('.photo-nav.prev');
+      const nextButton = gallery.querySelector('.photo-nav.next');
+      let currentIndex = 0;
+      const gap = 20;
+
+      function updatePhotoCarousel() {
+        const cardWidth = cards[0]?.getBoundingClientRect().width || 0;
+        const offset = currentIndex * (cardWidth + gap);
+        track.style.transform = `translateX(-${offset}px)`;
+        prevButton.disabled = currentIndex === 0;
+        nextButton.disabled = currentIndex === cards.length - 1;
+      }
+
+      prevButton.addEventListener('click', () => {
+        if (currentIndex > 0) {
+          currentIndex -= 1;
+          updatePhotoCarousel();
+        }
+      });
+
+      nextButton.addEventListener('click', () => {
+        if (currentIndex < cards.length - 1) {
+          currentIndex += 1;
+          updatePhotoCarousel();
+        }
+      });
+
+      window.addEventListener('resize', updatePhotoCarousel);
+      updatePhotoCarousel();
+    });
+  </script>
+
+</body>
+</html>
